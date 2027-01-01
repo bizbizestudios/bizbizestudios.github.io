@@ -77,9 +77,11 @@ figcaption{margin-top:10px;font-size:15px}
 .oynat:hover::after{background-color:#a92a21}
 @media(max-width:560px){.oynat:not(.acik)::after{width:60px;height:60px;background-size:32px}}
 .dizi .oynat{width:min(100%,calc((100svh - 200px)*16/9));min-width:min(100%,300px);aspect-ratio:16/9;border-radius:20px;background:#000;justify-self:end}
+h2.bas{margin:0 0 16px;font-size:clamp(28px,3vw,36px);line-height:1.1}
+.koyu hr{margin:clamp(40px,6vw,72px) 0 clamp(32px,4vw,48px);border:0;border-top:2px solid #fff5db40}
 .sonra{display:flex;align-items:center;gap:18px;margin-top:clamp(40px,6vw,72px);font:700 clamp(24px,2.6vw,30px)/1.2 "Baloo 2",sans-serif}
 .sonra img{width:84px}
-.bolumler{display:grid;grid-template-columns:minmax(0,1fr) minmax(0,1fr);gap:32px 24px;margin:clamp(40px,6vw,72px) 0 32px}
+.bolumler{display:grid;grid-template-columns:minmax(0,1fr) minmax(0,1fr);gap:32px 24px;margin:0 0 32px}
 .bolumler img{width:100%;aspect-ratio:16/9;object-fit:cover;border-radius:16px}
 .bolumler h3{margin-top:14px}
 .bolumler .dugme{margin-top:14px}
@@ -175,6 +177,8 @@ footer small{display:block;font-size:14px;max-width:1180px;margin:0 auto;padding
     </div>
     <a class="oynat" id="teaser" href="https://www.youtube.com/watch?v=esxmcjd0E1E" target="_blank" rel="noopener" aria-label="Dört Fincan teaser’ını oynat"><img src="assets/teaser-kapak.jpg" alt="Kaşlarını çatmış Defne ve kutusunda Acele: “Kaplumbağa da yalandı zaten.”"></a>
   </div>
+  <hr>
+  <h2 class="bas">Bölümler</h2>
   <div class="bolumler" id="bolumler" data-baslik="h3" data-sinir="2"></div>
   <a class="dugme" id="tum" href="bolumler.html" target="_blank" rel="noopener">Tüm bölümler</a>
   <div class="sonra"><img src="assets/yaziyor.png" alt=""><span>Sıradaki hikaye yazılıyor...</span></div>
