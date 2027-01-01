@@ -1,0 +1,317 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<title>Bizbize Studios</title>
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<meta name="description" content="A series about modern dating, told from one table by four friends. New episode every Sunday. In Turkish, with English subtitles.">
+<meta property="og:type" content="website">
+<meta property="og:site_name" content="Bizbize Studios">
+<meta property="og:locale" content="en_US">
+<meta property="og:title" content="Dört Fincan (Four Cups) | Bizbize Studios">
+<meta property="og:description" content="A series about modern dating, told from one table by four friends. New episode every Sunday. In Turkish, with English subtitles.">
+<meta property="og:url" content="https://bizbizestudios.info/en/">
+<meta property="og:image" content="https://bizbizestudios.info/assets/paylasim.jpg">
+<meta property="og:image:width" content="1200">
+<meta property="og:image:height" content="630">
+<meta property="og:image:alt" content="Dört Fincan (Four Cups): four colorful cups on a wooden table">
+<meta name="twitter:card" content="summary_large_image">
+<link rel="alternate" hreflang="tr" href="https://bizbizestudios.info/">
+<link rel="alternate" hreflang="en" href="https://bizbizestudios.info/en/">
+<link rel="icon" href="../assets/sekme.svg" type="image/svg+xml">
+<link rel="stylesheet" href="https://fonts.googleapis.com/css2?family=Baloo+2:wght@600;700;800&family=Nunito:ital,wght@0,400;0,600;0,800;1,600&display=swap">
+<style>
+:root{--krem:#FFF5DB;--yesil:#264035;--koyu:#291A12;--kirmizi:#C5352B;--sari:#F0B429;--mavi:#BFD4EA}
+*{box-sizing:border-box;min-width:0}
+html{scroll-behavior:smooth;scroll-padding-top:80px}
+body{margin:0;background:var(--krem);color:var(--koyu);color-scheme:light;font:17px/1.6 Nunito,system-ui,sans-serif;overflow-x:clip}
+img,video{max-width:100%;display:block}
+h1,h2,h3,p,figure{margin:0}
+h2,h3,nav a,.dugme{font-family:"Baloo 2",Nunito,sans-serif}
+h2{font-size:clamp(32px,4.6vw,52px);line-height:1.05;font-weight:800;text-wrap:balance}
+h3{font-size:24px;line-height:1.15;font-weight:700}
+p{max-width:62ch}
+a{color:inherit}
+:focus-visible{outline:3px solid var(--sari);outline-offset:3px;border-radius:6px}
+.bant{padding:clamp(48px,7vw,96px) max(5vw,16px)}
+.ic{max-width:1180px;margin:0 auto}
+.koyu{background:var(--yesil);color:var(--krem)}
+
+nav{position:sticky;top:0;z-index:5;background:var(--krem);display:flex;align-items:center;justify-content:space-between;gap:16px;padding:8px max(5vw,16px)}
+nav img{height:44px;width:auto}
+nav div{display:flex;gap:clamp(12px,2.4vw,30px)}
+nav a{font-weight:700;font-size:17px;text-decoration:none;display:flex;align-items:center;min-height:44px}
+nav .dil{display:flex;flex:none;border:2px solid var(--koyu);border-radius:99px;overflow:hidden}
+nav .dil a{display:flex;align-items:center;justify-content:center;min-width:44px;min-height:40px;padding:0 10px;font:700 16px "Baloo 2",sans-serif;text-decoration:none}
+nav .dil a:hover{background:var(--sari)}nav .dil [aria-current]{background:var(--yesil);color:var(--krem)}nav .dil a:focus-visible{outline-offset:-4px}
+nav div a:hover{text-decoration:underline;text-underline-offset:5px}
+
+.giris{position:relative;height:min(82vh,860px);min-height:520px;background:url(../assets/masa.jpg) 50% 100%/cover;display:flex;flex-direction:column;align-items:center;justify-content:space-between}
+.giris::before{content:"";position:absolute;inset:0;background:linear-gradient(#291a12cc,#291a1200 38%,#291a1200 62%,#291a12e6)}
+.giris>*{position:relative}
+.giris h1{width:min(560px,78vw);margin-top:clamp(6px,2vh,22px)}
+.giris h1 .ceviri{width:32%;margin:-10px auto 0}
+@media(max-width:560px){.genis{display:none}.giris h1 .ceviri{width:40%;margin-top:0}}
+.giris div{text-align:center;color:var(--krem);padding:0 16px 30px}
+.giris p{font:700 clamp(20px,2.4vw,28px)/1.25 "Baloo 2",sans-serif;margin:0 auto 14px;text-wrap:balance;text-shadow:0 0 3px var(--koyu),0 0 8px var(--koyu),0 0 18px var(--koyu),0 2px 26px var(--koyu)}
+.dugme{display:inline-flex;align-items:center;min-height:48px;padding:6px 26px;border-radius:99px;background:var(--kirmizi);color:#fff;font-weight:700;font-size:18px;text-decoration:none;border:2px solid var(--koyu)}
+.dugme:hover{background:#a92a21}
+
+.taraf{display:grid;grid-template-columns:minmax(0,5fr) minmax(0,7fr);gap:clamp(28px,5vw,64px);align-items:center}
+.taraf p{margin-top:16px}
+.kay{position:relative;aspect-ratio:16/9;border:3px solid var(--koyu);border-radius:20px;overflow:hidden;--x:50%}
+.kay img{position:absolute;inset:0;width:100%;height:100%;object-fit:cover}
+.kay img+img{clip-path:inset(0 0 0 var(--x))}
+.kay i{position:absolute;top:0;bottom:0;left:var(--x);width:4px;margin-left:-2px;background:var(--krem);pointer-events:none}
+.kay i::after{content:"";position:absolute;top:50%;left:50%;width:44px;height:44px;margin:-22px;border-radius:50%;background:var(--krem) url("data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 24 24' fill='none' stroke='%23291A12' stroke-width='2.5' stroke-linecap='round' stroke-linejoin='round'%3E%3Cpath d='M9 7l-5 5 5 5M15 7l5 5-5 5'/%3E%3C/svg%3E") center/26px no-repeat;border:2px solid var(--koyu)}
+.kay input{position:absolute;inset:0;width:100%;height:100%;margin:0;opacity:0;cursor:ew-resize;touch-action:pan-y}
+.kay:focus-within{outline:3px solid var(--kirmizi);outline-offset:3px}
+.kay span{position:absolute;bottom:12px;padding:2px 14px;border-radius:99px;background:var(--krem);font-weight:800;font-size:15px;pointer-events:none}
+.kay b{position:absolute;inset:0;pointer-events:none;clip-path:inset(0 calc(100% - var(--x)) 0 0)}
+.kay b+b{clip-path:inset(0 0 0 var(--x))}
+.kay b span{left:12px}.kay b+b span{left:auto;right:12px}
+figcaption{margin-top:10px;font-size:15px}
+
+.dizi{display:grid;grid-template-columns:minmax(0,4fr) minmax(0,7fr);gap:clamp(24px,4vw,56px);align-items:center}
+.dizi p{margin-top:16px}
+.oynat{position:relative;display:block;overflow:hidden}.oynat img,.oynat iframe{width:100%;height:100%;object-fit:cover;border:0;display:block}
+.oynat:not(.acik)::after{content:"";position:absolute;inset:0;margin:auto;width:84px;height:84px;border-radius:50%;border:3px solid var(--krem);background:var(--kirmizi) url("data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 24 24' fill='%23FFF5DB'%3E%3Cpath d='M8 5v14l11-7z'/%3E%3C/svg%3E") 54% 50%/46px no-repeat}
+.oynat:hover::after{background-color:#a92a21}
+@media(max-width:560px){.oynat:not(.acik)::after{width:60px;height:60px;background-size:32px}}
+.dizi .oynat{width:min(100%,calc((100svh - 200px)*16/9));min-width:min(100%,300px);aspect-ratio:16/9;border-radius:20px;background:#000;justify-self:end}
+.sonra{display:flex;align-items:center;gap:18px;margin-top:clamp(40px,6vw,72px);font:700 clamp(24px,2.6vw,30px)/1.2 "Baloo 2",sans-serif}
+.sonra img{width:84px}
+.bolumler{display:grid;grid-template-columns:minmax(0,1fr) minmax(0,1fr);gap:32px 24px;margin:clamp(40px,6vw,72px) 0 32px}
+.bolumler img{width:100%;aspect-ratio:16/9;object-fit:cover;border-radius:16px}
+.bolumler h3{margin-top:14px}
+.bolumler .dugme{margin-top:14px}
+.kapak{position:relative;display:block}
+.kapak span{position:absolute;top:12px;left:12px;padding:2px 16px;border-radius:99px;background:var(--sari);color:var(--koyu);border:2px solid var(--koyu);font:700 17px/1.5 "Baloo 2",sans-serif}
+.bolumler.tek{grid-template-columns:minmax(0,1fr)}
+.bolumler.tek article{display:grid;grid-template-columns:minmax(0,7fr) minmax(0,5fr);gap:clamp(20px,4vw,48px);align-items:center}
+#tum{background:none;border-color:var(--krem)}#tum:hover{background:#fff5db26}
+[hidden]{display:none!important}
+.bolumler time{color:var(--sari);font-weight:800}
+
+.kisiler{display:grid;grid-template-columns:repeat(4,minmax(0,1fr));margin-top:36px}
+.kisiler article{display:flex;flex-direction:column;padding:0 clamp(16px,2vw,28px) 32px;background:var(--r);color:var(--y)}
+.kisiler .yuz{width:calc(100% + 2*clamp(16px,2vw,28px));max-width:none;margin:0 calc(-1*clamp(16px,2vw,28px));aspect-ratio:1;object-fit:cover}
+.kisiler .f{width:118px;margin:-62px 0 8px auto}
+.kisiler h3{font-size:32px;margin-top:-34px}
+.kisiler p{margin-top:10px}
+.kisiler q{display:block;margin-top:16px;font:700 21px/1.3 "Baloo 2",sans-serif;quotes:"“" "”"}
+
+.hikaye{display:grid;grid-template-columns:minmax(0,1fr) minmax(0,1fr);gap:32px clamp(28px,6vw,80px)}
+.hikaye p{margin-top:16px}
+.not{grid-column:1/-1;border-top:3px solid var(--koyu);padding-top:20px;font-weight:600;max-width:none}
+
+.yer{display:grid;grid-template-columns:minmax(0,1fr) minmax(0,1fr);gap:32px clamp(28px,6vw,80px);align-items:start}
+.yer p{margin-top:16px}
+form{display:grid;gap:14px;background:var(--krem);color:var(--koyu);border-radius:20px;padding:clamp(20px,2.6vw,32px)}
+label{font-weight:800}
+input:not([type=range]),textarea{display:block;width:100%;margin-top:4px;padding:10px 14px;min-height:48px;font:16px/1.5 Nunito,sans-serif;color:inherit;background:#fff;border:2px solid var(--koyu);border-radius:12px}
+form .dugme{justify-self:start;cursor:pointer}
+#durum{margin:0;font-size:15px}
+
+footer{background:var(--koyu);color:var(--krem);overflow:hidden}
+footer .ic{display:flex;flex-wrap:wrap;justify-content:space-between;align-items:center;gap:20px 40px;padding:36px 0 12px}
+footer .ic img{height:58px}
+footer nav{all:unset;display:flex;flex-wrap:wrap;align-items:center;gap:8px 24px}
+footer small{display:block;font-size:14px;max-width:1180px;margin:0 auto;padding-bottom:14px}
+.tezgah{position:relative;height:clamp(84px,11vw,128px);background:linear-gradient(transparent 72%,#8A5A33 72%,#6E4526);touch-action:pan-y;user-select:none;-webkit-user-select:none}
+.tezgah button{position:absolute;left:0;bottom:6%;width:clamp(54px,8vw,96px);padding:0;border:0;background:none;cursor:grab;touch-action:pan-y;will-change:transform}
+.tezgah button:active{cursor:grabbing}
+.tezgah img{width:100%;pointer-events:none;-webkit-user-drag:none}
+
+@media(max-width:860px){
+  .taraf,.hikaye,.yer,.dizi{grid-template-columns:minmax(0,1fr)}
+  .kisiler{grid-template-columns:repeat(2,minmax(0,1fr))}
+}
+@media(max-width:560px){
+  html{scroll-padding-top:108px}
+  nav{flex-wrap:wrap;gap:0;padding-bottom:0}nav img{height:36px}nav a{font-size:15px}
+  nav>div{order:1;width:100%;justify-content:space-between;gap:8px}
+  .giris{height:74vh;background-position:54% 100%}
+  .bolumler,.bolumler.tek article,.kisiler{grid-template-columns:minmax(0,1fr)}
+}
+@media(prefers-reduced-motion:reduce){html{scroll-behavior:auto}}
+</style>
+</head>
+<body>
+<nav aria-label="Main menu">
+  <a href="#giris"><img src="../assets/bizbize-yazi-studios-yesil.svg" alt="Bizbize Studios"></a>
+  <div><a href="#dizi">The series</a><a href="#karakterler">Characters</a><a href="#hikaye">Our story</a><a href="#masa">Your seat<span class="genis">&nbsp;at the table</span></a></div>
+  <span class="dil" role="group" aria-label="Language"><a href="../" lang="tr" hreflang="tr" aria-label="Türkçe">TR</a><a href="./" lang="en" hreflang="en" aria-label="English" aria-current="true">EN</a></span>
+</nav>
+
+<header class="giris" id="giris">
+  <h1><img src="../assets/dort-fincan.png" alt="Dört Fincan"><img class="ceviri" src="../assets/four-cups.png" alt="Four Cups"></h1>
+  <div><p>Every story has two sides,<br>and every side has a table.</p><a class="dugme" href="#dizi">Watch the teaser</a></div>
+</header>
+
+<section class="bant"><div class="ic taraf">
+  <div>
+    <h2>Why two sides?</h2>
+    <p>You tell your friends what happened, and they take your side. Of course they do. They love you.</p>
+    <p>But somewhere else, the same story is being told at another table. And that table is taking sides, too.</p>
+    <p>It takes two to build a relationship, or not to. And everyone’s truth is a little different. In Dört Fincan, which means “four cups,” we listen to our table first. Then we hear the other side.</p>
+  </div>
+  <figure>
+    <div class="kay" id="kay">
+      <img src="../assets/taraf-sicak.jpg" alt="The night as Defne tells it: two people smiling in warm light">
+      <img src="../assets/taraf-mavi.jpg" alt="The night as Onur tells it: the same table in cold blue light">
+      <b><span>Defne’s night</span></b><b><span>Onur’s night</span></b><i></i>
+      <input id="cizgi" type="range" min="0" max="100" value="50" aria-label="Slide between the two sides">
+    </div>
+    <figcaption>Same table, same night. Slide the line.</figcaption>
+  </figure>
+</div></section>
+
+<section class="bant koyu" id="dizi"><div class="ic">
+  <div class="dizi">
+    <div>
+      <h2>Four friends, one table overlooking the Bosphorus</h2>
+      <p>Ghosting, red flags, “typing...” A series about modern dating, told from one table in Istanbul. Drawn like a comic book, told like a radio play.</p>
+      <p>Episodes are in Turkish, with English subtitles.</p>
+      <p>Watch every Sunday on YouTube. Coming soon to Spotify.</p>
+    </div>
+    <a class="oynat" id="teaser" href="https://www.youtube.com/watch?v=esxmcjd0E1E" target="_blank" rel="noopener" aria-label="Play the Dört Fincan teaser"><img src="../assets/teaser-kapak-en.jpg" alt="Defne frowning, and Acele the tortoise in his box: “The tortoise was a lie anyway.”"></a>
+  </div>
+  <div class="bolumler" id="bolumler" data-baslik="h3" data-sinir="2"></div>
+  <a class="dugme" id="tum" href="episodes.html" target="_blank" rel="noopener">All episodes</a>
+  <div class="sonra"><img src="../assets/yaziyor.png" alt=""><span>Typing the next story...</span></div>
+</div></section>
+
+<section id="karakterler" style="padding-top:clamp(48px,7vw,96px)">
+  <h2 style="text-align:center;padding:0 16px">Which cup are you?</h2>
+  <div class="kisiler" id="kisiler"></div>
+</section>
+
+<section class="bant" id="hikaye"><div class="ic hikaye">
+  <div>
+    <h2>How did it start?</h2>
+    <p>There was no single moment. Dört Fincan came together slowly, while we watched Turkish dramas and YouTube shows, talked through the troubles of modern dating with friends, and discovered how creative people were getting with AI tools.</p>
+  </div>
+  <div>
+    <h2>Why Bizbize?</h2>
+    <p>In Turkish, “biz bize” means “just us.” It’s about being with the people we love and belonging somewhere. We make stories that feel like our own: fictional, but never far from real life.</p>
+  </div>
+  <p class="not">Bizbize Studios is an independent, woman-founded studio. We use AI tools in our productions.</p>
+</div></section>
+
+<section class="bant koyu" id="masa"><div class="ic yer">
+  <div>
+    <h2>There’s a seat at the table</h2>
+    <p>Have a question, or something you’d like to make together? Write to us and let’s talk.</p>
+  </div>
+  <form id="form">
+    <label>Your name<input id="ad" name="ad" autocomplete="name" required></label>
+    <label>Your organization (optional)<input id="kurum" name="kurum" autocomplete="organization"></label>
+    <label>Your email<input id="eposta" name="email" type="email" autocomplete="email" required></label>
+    <label>Your message<textarea id="mesaj" name="mesaj" rows="4" required></textarea></label>
+    <input name="_gotcha" tabindex="-1" autocomplete="off" aria-hidden="true" style="display:none">
+    <button class="dugme">Send</button>
+    <p id="durum" role="status">We only use your details to reply to you.</p>
+  </form>
+</div></section>
+
+<footer>
+  <div style="padding:0 max(5vw,16px)">
+    <div class="ic"><img src="../assets/bizbize-yazi-studios-krem.svg" alt="Bizbize Studios"><nav aria-label="Social media"><a href="https://www.youtube.com/@bizbize.studios">YouTube</a><a href="https://www.instagram.com/bizbize.studios/">Instagram</a><span>Spotify (coming soon)</span></nav></div>
+    <small>Characters and events are fictional. © 2027 Bizbize Studios</small>
+  </div>
+  <div class="tezgah" id="tezgah">
+    <button aria-label="Zeynep’s cup"><img src="../assets/fincan-zeynep.png" alt=""></button>
+    <button aria-label="Defne’s cup"><img src="../assets/fincan-defne.png" alt=""></button>
+    <button aria-label="Acele, the tortoise" data-acele><img src="../assets/acele.png" alt=""></button>
+    <button aria-label="Cansu’s cup"><img src="../assets/fincan-cansu.png" alt=""></button>
+    <button aria-label="Elif’s cup"><img src="../assets/fincan-elif.png" alt=""></button>
+  </div>
+</footer>
+
+<script src="../bolumler.js"></script>
+<script>
+{
+  const kisiler=[
+    ['zeynep','Zeynep','#BFD4EA','#291A12','Literature teacher. Listens to everyone, leaves her own sentences unfinished.','Tea, not too strong.','My husband brought me tea yesterday. Out of nowhere. After fourteen years of marriage, I went to see what he’d broken.'],
+    ['defne','Defne','#B92F26','#FFF5DB','Digital marketer. Never trusting anyone again, until she trusts someone again.','Turkish coffee, no sugar, double.','He didn’t text back for three days. So I didn’t text either. Now we’re not texting together. We finally have something in common.'],
+    ['cansu','Cansu','#F0B429','#291A12','Graphic designer. Lives with her cat, Fatura, and has a nickname for everyone.','Something different every time.','People ask, ‘Why are you alone?’ I’m not alone, I have Fatura (“Bill”) at home. And they come every month.'],
+    ['elif','Elif','#3F5F4C','#FFF5DB','Political scientist. Lived in DC for ten years, now explains everything.','Filter coffee, milk on the side.','I wasn’t jealous. I was collecting data. For three hours. On Instagram.']
+  ];
+  document.getElementById('kisiler').innerHTML=kisiler.map(([k,ad,r,y,kim,icer,soz])=>`<article style="--r:${r};--y:${y}"><img class="yuz" src="../assets/${k}.jpg" alt="${ad} laughing"><img class="f" src="../assets/fincan-${k}.png" alt=""><h3>${ad}</h3><p>${kim}</p><p><strong>${icer}</strong></p><q>${soz}</q></article>`).join('');
+  // Teaser yalnızca tıklanınca YouTube'dan yüklenir.
+  document.getElementById('teaser').addEventListener('click',e=>{
+    if(e.ctrlKey||e.metaKey||e.shiftKey)return;
+    e.preventDefault();
+    const a=e.currentTarget,k=document.createElement('div'),f=document.createElement('iframe');
+    k.className='oynat acik';f.title='Dört Fincan teaser';f.allow='autoplay; encrypted-media; picture-in-picture; fullscreen';f.allowFullscreen=true;
+    f.referrerPolicy='strict-origin-when-cross-origin';
+    f.src='https://www.youtube-nocookie.com/embed/'+new URL(a.href).searchParams.get('v')+'?autoplay=1&playsinline=1&rel=0&hl=en&cc_load_policy=1&cc_lang_pref=en';
+    k.append(f);a.replaceWith(k);f.focus();
+  });
+  const c=document.getElementById('cizgi'),k=document.getElementById('kay');
+  c.addEventListener('input',()=>k.style.setProperty('--x',c.value+'%'));
+
+  const FORMSPREE='xkjbeblj'; // Stüdyonun iletişim formu.
+  const form=document.getElementById('form'),durum=document.getElementById('durum'),dugme=form.querySelector('button');
+  form.addEventListener('submit',async e=>{
+    e.preventDefault();
+    if(!FORMSPREE){durum.textContent='This is a draft and the form isn’t connected yet. Your message was not sent.';return}
+    dugme.disabled=true;durum.textContent='Sending...';
+    try{
+      const c=await fetch('https://formspree.io/f/'+FORMSPREE,{method:'POST',body:new FormData(form),headers:{Accept:'application/json'}});
+      if(!c.ok)throw 0;
+      form.reset();durum.textContent='We got your message, thank you. We’ll get back to you as soon as we can.';
+    }catch{durum.textContent='Your message couldn’t be sent. Could you try again in a little while?'}
+    dugme.disabled=false;
+  });
+}
+</script>
+<script>
+// Alttaki tezgah: fincanlar ve Acele tek bir çizgide kayar, çarpışınca birbirini savurur.
+{
+  const t=document.getElementById('tezgah'),sakin=matchMedia('(prefers-reduced-motion: reduce)');
+  const p=[...t.children].map(el=>({el,x:0,v:0,m:'acele' in el.dataset?1.6:1,a:'acele' in el.dataset}));
+  let W=0,w=0,tut=null,son=0,yon=1,gorunur=true;
+  const sigdir=()=>{ // Sıra hiç bozulmaz: kimse kimsenin içinden geçmez, tezgahtan düşmez.
+    for(let i=0;i<p.length;i++)p[i].x=Math.max(p[i].x,i?p[i-1].x+w:0);
+    for(let i=p.length-1;i>=0;i--)p[i].x=Math.min(p[i].x,i<p.length-1?p[i+1].x-w:W-w);
+  };
+  const olc=()=>{const e=W;W=t.clientWidth;w=p[0].el.offsetWidth;
+    const ara=Math.min(w*1.5,(W-w)/(p.length-1));
+    p.forEach((b,i)=>b.x=e?b.x*W/e:(W-w)/2+(i-2)*ara);sigdir();ciz()};
+  const ciz=()=>p.forEach(b=>b.el.style.transform=`translateX(${b.x.toFixed(1)}px) rotate(${Math.max(-22,Math.min(22,b.v*.03)).toFixed(1)}deg)`);
+  const adim=dt=>{
+    p.forEach((b,i)=>{
+      if(tut?.b===b){const h=Math.max(i*w,Math.min(W-(p.length-i)*w,tut.x));b.v=b.v*.6+(h-b.x)/dt*.4;b.x=h;return}
+      b.v*=Math.exp(-1.3*dt);
+      if(b.a&&!sakin.matches&&Math.abs(b.v)<6)b.v=5*yon;
+      b.x+=b.v*dt;
+    });
+    for(let i=1;i<p.length;i++){const a=p[i-1],b=p[i];
+      if(b.x-a.x<w&&a.v>b.v){
+        if((a.a||b.a)&&Math.abs(a.v)<7&&Math.abs(b.v)<7){yon=a.a?-1:1;(a.a?a:b).v=5*yon;continue}
+        const A=tut?.b===a?1e6:a.m,B=tut?.b===b?1e6:b.m,u=a.v-b.v,j=1.85*u*A*B/(A+B);
+        if(A<1e6)a.v-=j/A;if(B<1e6)b.v+=j/B;
+      }}
+    const s=p[0],z=p[p.length-1];
+    if(s.x<0&&s.v<0)s.v*=-.7;if(z.x>W-w&&z.v>0)z.v*=-.7;
+    if(tut){const k=p.indexOf(tut.b);for(let i=k-1;i>=0;i--)p[i].x=Math.min(p[i].x,p[i+1].x-w);for(let i=k+1;i<p.length;i++)p[i].x=Math.max(p[i].x,p[i-1].x+w)}
+    sigdir();
+  };
+  const dongu=n=>{const dt=Math.min(.032,(n-son)/1000);son=n;if(gorunur&&dt>0){adim(dt);ciz()}requestAnimationFrame(dongu)};
+  p.forEach(b=>{
+    const birak=()=>{if(tut?.b===b){b.v=Math.max(-1600,Math.min(1600,b.v));tut=null}};
+    b.el.addEventListener('pointerdown',e=>{b.el.setPointerCapture?.(e.pointerId);b.v=0;tut={b,x:b.x,f:e.clientX-b.x}});
+    b.el.addEventListener('pointermove',e=>{if(tut?.b===b)tut.x=e.clientX-tut.f});
+    for(const o of ['pointerup','pointercancel','lostpointercapture'])b.el.addEventListener(o,birak);
+    b.el.addEventListener('keydown',e=>{const y={ArrowLeft:-1,ArrowRight:1}[e.key];if(y){e.preventDefault();b.v=700*y}});
+    b.el.addEventListener('dragstart',e=>e.preventDefault());
+  });
+  const ro=new ResizeObserver(olc);ro.observe(t);
+  const io=new IntersectionObserver(e=>gorunur=e[0].isIntersecting);io.observe(t);
+  olc();requestAnimationFrame(n=>{son=n;requestAnimationFrame(dongu)});
+}
+</script>
+</body>
+</html>

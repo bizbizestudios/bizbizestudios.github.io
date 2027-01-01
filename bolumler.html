@@ -16,6 +16,8 @@
 <meta property="og:image:height" content="630">
 <meta property="og:image:alt" content="Dört Fincan: ahşap masada dört renkli fincan">
 <meta name="twitter:card" content="summary_large_image">
+<link rel="alternate" hreflang="tr" href="https://bizbizestudios.info/bolumler.html">
+<link rel="alternate" hreflang="en" href="https://bizbizestudios.info/en/episodes.html">
 <link rel="icon" href="assets/sekme.svg" type="image/svg+xml">
 <link rel="stylesheet" href="https://fonts.googleapis.com/css2?family=Baloo+2:wght@700;800&family=Nunito:wght@400;800&display=swap">
 <style>
@@ -24,7 +26,11 @@
 body{margin:0;min-height:100vh;background:var(--yesil);color:var(--krem);color-scheme:light;font:17px/1.6 Nunito,system-ui,sans-serif}
 img{max-width:100%;display:block}p,h1,h2{margin:0}
 a{color:inherit}:focus-visible{outline:3px solid var(--sari);outline-offset:3px;border-radius:6px}
-nav{background:var(--krem);padding:8px max(5vw,16px)}nav a{display:inline-block}nav img{height:44px}
+nav{display:flex;align-items:center;justify-content:space-between;background:var(--krem);color:var(--koyu);padding:8px max(5vw,16px)}
+nav .dil{display:flex;flex:none;border:2px solid var(--koyu);border-radius:99px;overflow:hidden}
+nav .dil a{display:flex;align-items:center;justify-content:center;min-width:44px;min-height:40px;padding:0 10px;font:700 16px "Baloo 2",sans-serif;text-decoration:none}
+nav .dil a:hover{background:var(--sari)}nav .dil [aria-current]{background:var(--yesil);color:var(--krem)}nav .dil a:focus-visible{outline-offset:-4px}
+nav a{display:inline-block}nav img{height:44px}
 main{max-width:1180px;margin:0 auto;padding:clamp(32px,5vw,64px) 16px 72px}
 h1{margin-bottom:32px;font:800 clamp(36px,5vw,52px)/1.05 "Baloo 2",sans-serif}
 .sonra{display:flex;align-items:center;gap:18px;margin:32px 0;font:700 clamp(22px,2.6vw,30px)/1.2 "Baloo 2",sans-serif}.sonra img{width:84px}
@@ -39,7 +45,7 @@ time{display:block;margin:8px 0;color:var(--sari);font-weight:800}
 </style>
 </head>
 <body>
-<nav><a href="index.html"><img src="assets/bizbize-yazi-studios-yesil.svg" alt="Bizbize Studios ana sayfası"></a></nav>
+<nav><a href="index.html"><img src="assets/bizbize-yazi-studios-yesil.svg" alt="Bizbize Studios ana sayfası"></a><span class="dil" role="group" aria-label="Dil, Language"><a href="bolumler.html" lang="tr" hreflang="tr" aria-label="Türkçe" aria-current="true">TR</a><a href="en/episodes.html" lang="en" hreflang="en" aria-label="English">EN</a></span></nav>
 <main>
   <h1>Dört Fincan, 1. sezon</h1>
   <div id="bolumler" data-baslik="h2"></div>
